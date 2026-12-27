@@ -153,6 +153,7 @@ module.exports = {
     "the_silver_searcher",
     "tmux",
     "todo-txt",
+    "trash", // keg-only; .shellpaths adds it to PATH
     "tree",
     "ttyrec",
     "unbound",
