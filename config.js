@@ -41,6 +41,7 @@ module.exports = {
     "gdk-pixbuf",
     "gettext",
     "gflags",
+    "gh", // GitHub CLI
     "ghostscript",
     "giflib",
     "gifsicle",
